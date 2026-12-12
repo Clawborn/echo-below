@@ -1,0 +1,13 @@
+.DS_Store
+node_modules/
+qa/film/
+qa/*.jpg
+!qa/start.jpg
+!qa/wide.jpg
+!qa/pulse1.jpg
+!qa/pulse3.jpg
+!qa/journal.jpg
+*.mp4
+*.wav
+*.log
+.env*

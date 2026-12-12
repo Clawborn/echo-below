@@ -1,0 +1,10 @@
+import {readFileSync, writeFileSync, mkdirSync} from 'node:fs';
+import {fileURLToPath} from 'node:url';
+process.chdir(fileURLToPath(new URL('.',import.meta.url)));
+const read = file => readFileSync(file,'utf8');
+const assets = Object.fromEntries(['title','cover','biomes','heart'].map(name=>[name,'data:image/webp;base64,'+readFileSync('art/'+name+'.webp').toString('base64')]));
+const source = ['audio','craft','fauna','rocks','relics','world','view','log','game'].map(k=>read('src/'+k+'.js')).join('\n;\n');
+const html=read('src/shell.html').replace('art/title.webp',assets.title).replace('/*STYLES*/',()=>read('src/style.css')).replace('/*CODE*/',()=> 'const ART='+JSON.stringify({...assets,title:undefined})+';\n'+source);
+mkdirSync('dist',{recursive:true});
+writeFileSync('dist/地心回响.html',html);
+console.log('Browser game built -',Buffer.byteLength(html),'bytes');

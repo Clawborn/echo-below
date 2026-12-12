@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#021720">
+<title>地心回响 · Echo Below</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='20' fill='%23091c29'/%3E%3Cpath d='M9 11l11 8 11-8M9 21l11 8 11-8' fill='none' stroke='%23ffcb58' stroke-width='4'/%3E%3C/svg%3E">
+<style>/*STYLES*/</style>
+</head>
+<body>
+<main id="app">
+<canvas id="water" aria-label="潜航游戏画面"></canvas>
+<section id="home">
+  <div id="titleMenu">
+    <h1><img src="art/title.webp" alt="地心回响"></h1>
+    <div class="eng"><i></i>ECHO BELOW<i></i></div>
+    <div class="homeButtons">
+      <button class="big gold" id="start"><span data-icon="dive"></span><b>开始下潜</b></button>
+      <button class="big" id="manual"><span data-icon="book"></span><b>潜航手册</b></button>
+      <button class="textBtn" id="restart" hidden><span data-icon="again"></span>重新开始</button>
+    </div>
+  </div>
+  <div class="destination"><span data-icon="planet"></span><div>目标深度<strong>6,371 <small>km</small></strong></div></div>
+</section>
+<div id="hud" hidden>
+ <div class="vitals">
+  <div class="layer"><i></i><span id="layerName">晶蓝裂谷</span></div>
+  <div class="depth"><span id="depth">0</span> <small>km</small></div>
+  <div class="hpLine"><span data-icon="heart"></span><div id="hp"></div></div>
+ </div>
+ <div class="mission"><span id="missionTitle"></span><span id="pips"></span></div>
+ <div id="guidance" role="status"></div>
+ <div class="controls">
+  <div class="steer"><kbd>W A S D</kbd><span>移动</span></div>
+  <button id="pulse"><span data-icon="sonar"></span><kbd>Space</kbd><b>声呐</b></button>
+  <button id="dash"><span data-icon="dash"></span><kbd>Shift</kbd><b>冲刺</b></button>
+  <div class="steer"><kbd>M</kbd><span>地图</span></div>
+ </div>
+ <div id="stick"><i></i></div>
+ <div id="flash"></div>
+</div>
+<div id="tools">
+ <button id="journal" class="round" aria-label="航海日志 (J)" title="航海日志 (J)" hidden><span data-icon="shell"></span></button>
+ <button id="sound" aria-label="静音" title="静音" class="round"></button>
+ <button id="expand" aria-label="全屏" title="全屏" class="round"><span data-icon="full"></span></button>
+ <button id="map" aria-label="航线图 (M)" title="航线图 (M)" class="round" hidden><span data-icon="map"></span></button>
+ <button id="pause" aria-label="暂停 (Esc)" title="暂停 (Esc)" class="round" hidden><span data-icon="pause"></span></button>
+</div>
+<div id="notice" role="status"></div>
+<section id="backdrop" hidden>
+ <div id="dialog" role="dialog" aria-modal="true" aria-labelledby="heading"></div>
+</section>
+</main>
+<script>/*CODE*/</script>
+</body></html>
