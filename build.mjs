@@ -7,4 +7,7 @@ const source = ['audio','craft','fauna','rocks','relics','world','view','log','g
 const html=read('src/shell.html').replace('art/title.webp',assets.title).replace('/*STYLES*/',()=>read('src/style.css')).replace('/*CODE*/',()=> 'const ART='+JSON.stringify({...assets,title:undefined})+';\n'+source);
 mkdirSync('dist',{recursive:true});
 writeFileSync('dist/地心回响.html',html);
+mkdirSync('docs',{recursive:true});
+writeFileSync('docs/index.html',html);
+writeFileSync('docs/.nojekyll','');
 console.log('Browser game built -',Buffer.byteLength(html),'bytes');

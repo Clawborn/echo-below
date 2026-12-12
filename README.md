@@ -1,6 +1,8 @@
 # 地心回响 · Echo Below
 
-![地心回响 · Echo Below](qa/wide.jpg)
+[![地心回响 · Echo Below](qa/wide.jpg)](https://clawborn.github.io/echo-below/)
+
+**[立即在线游玩 · Play Echo Below](https://clawborn.github.io/echo-below/)**
 
 地下 6,371 公里，谁在敲门？驾驶「萤火号」穿过四片地下海，寻找这段声音的源头。每片海域都藏着一枚记忆螺，收集它们会改变结局。
 
@@ -33,7 +35,7 @@
 
 ## 工程
 
-用 Node.js 运行 `node build.mjs` 重新生成 dist 下的独立文件。构建只依赖 Node 内置模块。
+用 Node.js 运行 `node build.mjs` 重新生成 `dist/地心回响.html` 与 `docs/index.html`。GitHub Pages 从 `main` 分支的 `docs/` 发布。构建只依赖 Node 内置模块。
 
 - `src/world.js` 包含世界坐标、关卡与故事，`src/game.js` 处理航行、碰撞、存档和菜单。
 - `src/view.js` 和 `src/log.js` 负责镜头、声呐、地心节拍与日志展示。
